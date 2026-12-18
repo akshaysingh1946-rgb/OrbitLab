@@ -1,12 +1,12 @@
-# Python virtual environment
+# Virtual environments
 .venv/
+venv/
 
-# Python cache
+# Python cache files
 __pycache__/
 *.py[cod]
 
-# VS Code settings
-.vscode/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
 
-# Environment variables
-.env
+.pytest_cache/

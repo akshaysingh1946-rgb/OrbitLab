@@ -29,7 +29,12 @@ def simulate_orbit(spacecraft, duration, time_step):
         spacecraft.velocity
     ))
 
-    time_values = np.arange(0, duration + time_step, time_step)
+    time_values = np.arange(0, duration, time_step)
+
+    if not np.isclose(time_values[-1], duration):
+         time_values = np.append(time_values, duration)
+    else:
+        time_values[-1] = duration
 
     solution = solve_ivp(
         orbital_equations,
